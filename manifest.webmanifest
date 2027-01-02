@@ -1,6 +1,6 @@
 {
-  "name": "Journey Within enquiries",
-  "short_name": "JW Enquiries",
+  "name": "Journey Within Studio",
+  "short_name": "JW Studio",
   "start_url": "./?go=1",
   "scope": "./",
   "display": "browser",
